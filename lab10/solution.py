@@ -19,9 +19,9 @@ def matrix_vector_product(matrix: list[list[float]], vector: list[float]) -> lis
     return (a @ v).tolist()
 
 def matrix_multiply(left: list[list[float]], right: list[list[float]]) -> list[list[float]]:
-    l = np.array(left)
+    lef = np.array(left)
     r = np.array(right)
-    return (l @ r).tolist()
+    return (lef @ r).tolist()
 
 def transpose_matrix(matrix: list[list[float]]) -> list[list[float]]:
     a = np.array(matrix)
@@ -35,9 +35,9 @@ def solve_system(matrix: list[list[float]], vector: list[float]) -> list[float]:
 
 def tensor_channel_mean(tensor: list) -> list:
     t = np.array(tensor)
-    return t.mean(axis=1).tolist()
+    return t.mean(axis=-1).tolist()
 
 def point_distance(first: list[float], second: list[float]) -> float:
     f = np.array(first)
     s = np.array(second)
-    return round(np.linalg.norm(f - s), 6)
+    return round(float(np.linalg.norm(f - s)), 6)
