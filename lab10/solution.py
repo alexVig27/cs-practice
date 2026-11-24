@@ -7,3 +7,8 @@ def make_table(rows: int, columns: int) -> list[list[int]]:
 def rectangle(matrix: list[list[float]], row_start: int, row_stop: int, column_start: int, column_stop: int) -> list[list[float]]:
     a = np.array(matrix)
     return a[row_start:row_stop, column_start:column_stop].tolist()
+
+def replace_rectangle(matrix: list[list[float]], row_start: int, row_stop: int, column_start: int, column_stop: int, value: float) -> list[list[float]]:
+    a = np.array(matrix).copy()
+    a[row_start:row_stop, column_start:column_stop] = value
+    return a.tolist()
