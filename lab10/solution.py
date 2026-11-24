@@ -32,3 +32,8 @@ def solve_system(matrix: list[list[float]], vector: list[float]) -> list[float]:
     v = np.array(vector)
     res = np.linalg.solve(a, v)
     return res.tolist()
+
+def tensor_channel_mean(tensor: list) -> list:
+    t = np.array(tensor)
+    return t.mean(axis=1).tolist()
+
