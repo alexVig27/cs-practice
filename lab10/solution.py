@@ -31,9 +31,13 @@ def solve_system(matrix: list[list[float]], vector: list[float]) -> list[float]:
     a = np.array(matrix)
     v = np.array(vector)
     res = np.linalg.solve(a, v)
-    return res.tolist()
+    return np.round(res, 6).tolist()
 
 def tensor_channel_mean(tensor: list) -> list:
     t = np.array(tensor)
     return t.mean(axis=1).tolist()
 
+def point_distance(first: list[float], second: list[float]) -> float:
+    f = np.array(first)
+    s = np.array(second)
+    return round(np.linalg.norm(f - s), 6)
