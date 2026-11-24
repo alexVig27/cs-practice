@@ -27,3 +27,8 @@ def transpose_matrix(matrix: list[list[float]]) -> list[list[float]]:
     a = np.array(matrix)
     return a.T.tolist()
 
+def solve_system(matrix: list[list[float]], vector: list[float]) -> list[float]:
+    a = np.array(matrix)
+    v = np.array(vector)
+    res = np.linalg.solve(a, v)
+    return res.tolist()
