@@ -17,3 +17,16 @@ plt.ylabel("Посетители, чел.")
 plt.grid(True)
 plt.savefig(charts / "01_library.png")
 plt.close()
+
+
+courses = ["Python", "Английский", "Дизайн", "Робототехника"]
+students = [34, 21, 17, 28]
+fig, ax = plt.subplot()
+bars = ax.bar(courses, students)
+ax.bar_label(bars)
+ax.title("Запись на факультативы")
+ax.set_xlabel("Факультатив")
+ax.set_ylabel("Студенты, чел.")
+ax.set_ylim(0, 40)
+plt.savefig(charts / "02_courses.png")
+plt.close()
